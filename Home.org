@@ -1,5 +1,0 @@
-Welcome to the LogicielDeDessinSimplifieEnJava wiki!
-
-# Présentation de l'interface du logiciel
-![accueil](https://s17.postimg.org/8p0a1m08v/accueil_logi.png)
-
